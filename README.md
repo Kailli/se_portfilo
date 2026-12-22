@@ -1,25 +1,33 @@
 # Eaint Thwin Kyaw | Software Engineer Portfolio
 
-A static portfolio focused on Python backend engineering, enterprise applications, API integration, and production deployment.
+A static portfolio highlighting software engineering experience in Python backend development, enterprise applications, API integration, and production support, alongside independent engineering demo projects.
+
+## Personal engineering demos
+
+The portfolio presents each demo with its flow diagram and source repository:
+
+- **Deliver Order Robot System** — restaurant ordering and simulated robotic delivery. [GitHub](https://github.com/Kailli/deliver_order_robot_system)
+- **CloudSentinel** — cloud monitoring and incident visibility. [GitHub](https://github.com/Kailli/cloudSentinel)
+- **LedgerSync** — financial data import and reconciliation workflows. [GitHub](https://github.com/Kailli/ledgersync)
+
+These are independent demos, separate from the professional enterprise case studies. The diagrams illustrate project flows and do not imply that every component is implemented or deployed.
 
 ## Local preview
-
-Run this command from the repository:
 
 ```bash
 python3 -m http.server 8097 --bind 127.0.0.1
 ```
 
-Open [http://localhost:8097/](http://localhost:8097/). The site uses relative asset URLs and runs as a GitHub Pages project site under `/se_portfilo/` with no build step.
+Open [http://localhost:8097/](http://localhost:8097/). This static site has no build step and is configured for GitHub Pages at `/se_portfilo/`.
 
-## Content and links
+## Files
 
-- `index.html` contains the profile, skills, project case studies, experience, and metadata. Update both the visible profile and the relevant social or structured metadata when changing professional details.
-- Update the CV and video destinations on the `cv-link` and `video-link` anchors in `index.html`. The other buttons reuse those URLs. The video preview is derived from the Google Drive file view URL.
-- `styles.css` contains the palette, type, and responsive layouts. `script.js` enhances the mobile navigation and opens the video dialog.
-- `professional_photo.jpg` is the supplied portrait. `professional_photo-480.jpg` is its smaller responsive variant, and `favicon.svg` supplies the ETK icon.
-- `fonts/` contains the local Inter and Instrument Serif font subsets with their SIL Open Font Licenses.
+- `index.html` contains portfolio content and metadata.
+- `styles.css` contains the visual theme and responsive layout.
+- `script.js` enhances mobile navigation and the introduction video dialog.
+- `deliver-order-diagram.png`, `cloudSentinel-diagram.png`, and `LedgerSync-diagram.png` are the demo flow diagrams.
+- The portrait, favicon, and licensed local fonts are included in the repository.
 
 ## Checks
 
-The repository has no framework build, linter, or automated test command. Run `node --check script.js` for a JavaScript syntax check and use a browser to check navigation, case studies, and the introduction modal.
+There is no framework build or automated test command. Run `node --check script.js` for a JavaScript syntax check and review navigation, project links and diagrams, case studies, and the introduction modal in a browser.
