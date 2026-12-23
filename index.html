@@ -152,7 +152,7 @@
               <details class="case-study">
                 <summary aria-describedby="biometric-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
-                  <div><dt>How it works</dt><dd>A server-side Python scheduler fetches ZKT logs over SFTP every 3 seconds. The integration turns those logs into attendance records that Odoo HR and payroll can use.</dd></div>
+                  <div><dt>How it works</dt><dd>A server-side Python scheduler fetches ZKT logs over SFTP and syncs them to Odoo for attendance and payroll. Attendance updates can wait until the next scheduled sync, which limits unnecessary requests and server load.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -166,14 +166,13 @@
             </figure>
             <div class="project-body">
               <p class="eyebrow">Backend Engineering / APIs</p>
-              <h3 id="api-title">Mobile Application &amp; REST API Integration</h3>
+              <h3 id="api-title">Mobile HR App &amp; REST APIs</h3>
               <p>I built APIs for a mobile HR app used by 8 companies, with around 100 users at one company.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>REST APIs</li><li>JSON</li><li>PostgreSQL</li><li>Odoo</li></ul>
               <details class="case-study">
                 <summary aria-describedby="api-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
                   <div><dt>HR app</dt><dd>Employees can check attendance, remaining work hours, and notifications. The app supports one device per user and up to 3 backend accounts per company.</dd></div>
-                  <div><dt>Gold mini-app</dt><dd>I fixed an overwrite issue in the Gold mini-app API.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -194,6 +193,26 @@
                 <summary aria-describedby="erp-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
                   <div><dt>How it works</dt><dd>I changed Python business rules and JavaScript screens to match how teams worked day to day. Odoo handled recurring steps and stored the records in PostgreSQL.</dd></div>
+                </dl>
+                <p class="confidential">Enterprise Project · Confidential</p>
+              </details>
+            </div>
+          </article>
+
+          <article class="project">
+            <figure class="workflow workflow-api">
+              <figcaption>Illustrative workflow</figcaption>
+              <ol><li>Gold mini-app</li><li>Gold backend</li><li>Banking APIs</li></ol>
+            </figure>
+            <div class="project-body">
+              <p class="eyebrow">Backend Engineering / Banking</p>
+              <h3 id="gold-title">Gold Mini-App in a Banking Payment App</h3>
+              <p>I built APIs and the main dashboard backend for the Gold mini-app, and integrated the Gold backend with banking APIs.</p>
+              <details class="case-study">
+                <summary aria-describedby="gold-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
+                <dl class="case-facts">
+                  <div><dt>How it works</dt><dd>The Gold mini-app runs inside the banking payment app. Each has its own frontend and backend. The Gold frontend calls Gold APIs, and the Gold backend connects to banking APIs.</dd></div>
+                  <div><dt>API fix</dt><dd>I resolved an overwrite issue in the Gold mini-app API.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -277,8 +296,8 @@
             <ul>
               <li>Turn bank budget rules into Python workflows that check submissions and route approvals.</li>
               <li>Build REST APIs for a mobile HR app used by 8 companies, with around 100 users at one company.</li>
-              <li>Fetch ZKT attendance logs over SFTP every 3 seconds with a server-side Python scheduler and sync them to Odoo.</li>
-              <li>Fixed an overwrite issue in the Gold mini-app API.</li>
+              <li>Schedule ZKT attendance syncs to Odoo with Python and SFTP to limit server load.</li>
+              <li>Built Gold mini-app APIs and the main dashboard backend for a banking payment app, and integrated the Gold backend with banking APIs.</li>
               <li>Deploy to AWS EC2 and on-premises Linux servers. Investigate API timeouts and fix Docker or Nginx configuration issues.</li>
               <li>Review code and mentor junior developers.</li>
             </ul>
