@@ -126,7 +126,7 @@ button, summary { font: inherit; cursor: pointer; }
   letter-spacing: .09em;
 }
 
-.nav-toggle, .icon-button {
+.nav-toggle {
   display: inline-grid;
   place-items: center;
   width: 44px;
@@ -292,7 +292,7 @@ h3 {
   color: var(--espresso);
 }
 
-.button-outline:hover, .nav-contact:hover, .icon-button:hover, .nav-toggle:hover {
+.button-outline:hover, .nav-contact:hover, .nav-toggle:hover {
   background: #eee0d1;
 }
 
@@ -374,11 +374,21 @@ h3 {
 .project-grid { display: grid; align-items: start; gap: 20px; }
 
 #personal-projects .project-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
-#personal-projects .project > img { display: block; width: 100%; height: clamp(190px, 22vw, 270px); padding: 16px; background: #07111b; object-fit: contain; border-bottom: 1px solid var(--line); }
+.diagram-link { display: block; cursor: zoom-in; }
+.diagram-link > img {
+  display: block;
+  width: 100%;
+  height: clamp(190px, 22vw, 270px);
+  padding: 16px;
+  background: #07111b;
+  object-fit: contain;
+  border-bottom: 1px solid var(--line);
+}
+
 #personal-projects .project-body { gap: 12px; }
-#personal-projects .project-body .eyebrow, #personal-projects .project-body h3, #personal-projects .project-body p { margin: 0; }
+#personal-projects .project-body h3, #personal-projects .project-body p { margin: 0; }
 #personal-projects .project-body h3 { line-height: 1.15; }
-#personal-projects .project-body > p:not(.eyebrow) { line-height: 1.55; }
+#personal-projects .project-body p { line-height: 1.55; }
 #personal-projects .project-body .button { align-self: flex-start; margin-top: 4px; }
 
 .project {
@@ -626,22 +636,6 @@ h3 {
 
 .footer-inner p { font-weight: 700; }
 .footer-inner span { font-weight: 400; }
-
-.video-dialog {
-  width: min(920px, 100% - 24px);
-  max-height: calc(100% - 24px);
-  padding: clamp(12px, 3vw, 24px);
-  border: 1px solid var(--line);
-  background: var(--ivory);
-  color: var(--ink);
-}
-
-.video-dialog::backdrop { background: #211612d9; }
-.dialog-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
-.dialog-header h2 { font-size: clamp(2rem, 5vw, 3rem); }
-.video-frame { aspect-ratio: 16 / 9; background: var(--espresso); }
-.video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
-.dialog-link { margin-top: 6px; }
 
 @media (min-width: 650px) {
   .hero {

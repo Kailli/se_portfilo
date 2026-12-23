@@ -27,12 +27,3 @@ document.querySelector(".site-header").addEventListener("keydown", (event) => {
     navToggle.focus();
   }
 });
-
-document.querySelectorAll("[data-link]").forEach((link) => {
-  const source = document.getElementById(link.dataset.link);
-  link.href = source.href;
-  if (source.target) {
-    link.target = source.target;
-    link.rel = source.rel;
-  }
-});
