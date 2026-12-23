@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Eaint Thwin Kyaw | Software Engineer | Python Backend &amp; APIs</title>
+  <title>Eaint Thwin Kyaw | Software Engineer | Python Backend &amp; Integrations</title>
   <meta name="description" content="Software Engineer with 4+ years of experience building Python backend systems, REST APIs, enterprise applications, and production integrations using PostgreSQL, AWS, and Docker.">
   <meta name="theme-color" content="#F8F3EB">
-  <link rel="canonical" href="https://kailli.github.io/se_portfilo/">
+  <link rel="canonical" href="https://kailli.github.io/se_portfolio/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Eaint Thwin Kyaw | Software Engineer | Python Backend &amp; APIs">
+  <meta property="og:title" content="Eaint Thwin Kyaw | Software Engineer | Python Backend &amp; Integrations">
   <meta property="og:description" content="Software Engineer with 4+ years of experience building Python backend systems, REST APIs, enterprise applications, and production integrations using PostgreSQL, AWS, and Docker.">
-  <meta property="og:url" content="https://kailli.github.io/se_portfilo/">
-  <meta property="og:image" content="https://kailli.github.io/se_portfilo/professional_photo.jpg">
+  <meta property="og:url" content="https://kailli.github.io/se_portfolio/">
+  <meta property="og:image" content="https://kailli.github.io/se_portfolio/professional_photo.jpg">
   <meta property="og:image:alt" content="Professional portrait of Eaint Thwin Kyaw">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Eaint Thwin Kyaw | Software Engineer | Python Backend &amp; APIs">
+  <meta name="twitter:title" content="Eaint Thwin Kyaw | Software Engineer | Python Backend &amp; Integrations">
   <meta name="twitter:description" content="Python backend systems, REST APIs, enterprise applications, and production deployment.">
-  <meta name="twitter:image" content="https://kailli.github.io/se_portfilo/professional_photo.jpg">
+  <meta name="twitter:image" content="https://kailli.github.io/se_portfolio/professional_photo.jpg">
   <meta name="twitter:image:alt" content="Professional portrait of Eaint Thwin Kyaw">
   <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,8 +30,8 @@
       "@type": "Person",
       "name": "Eaint Thwin Kyaw",
       "jobTitle": "Software Engineer",
-      "url": "https://kailli.github.io/se_portfilo/",
-      "image": "https://kailli.github.io/se_portfilo/professional_photo.jpg",
+      "url": "https://kailli.github.io/se_portfolio/",
+      "image": "https://kailli.github.io/se_portfolio/professional_photo.jpg",
       "sameAs": ["https://github.com/Kailli", "https://www.linkedin.com/in/eaint-thwin-kyaw"],
       "address": {
         "@type": "PostalAddress",
@@ -85,12 +85,13 @@
       <div class="hero-copy">
         <p class="eyebrow location"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Yangon, Myanmar</p>
         <h1 id="hero-title">Eaint Thwin Kyaw</h1>
-        <p class="hero-role">Software Engineer</p>
-        <p class="hero-specialties">Python Backend · API Integration · Cloud Deployment</p>
-        <p class="hero-summary">I build Python applications and APIs. At MSIS, I work on everything from routing bank budgets for approval to getting attendance data into a mobile HR app. I also deploy the software and help track down issues when it’s running in production.</p>
+        <p class="hero-role">Software Engineer | Python Backend &amp; Integrations</p>
+        <p class="hero-availability">Open to relocation | Requires visa sponsorship</p>
+        <p class="hero-summary">I’m a software engineer with over four years of experience building Python backends, REST APIs, and enterprise applications. I use PostgreSQL and Odoo to automate business workflows and integrate mobile apps, biometric devices, and third-party services. I deploy and troubleshoot applications on AWS and Linux, and I build monitoring and financial reconciliation tools with FastAPI and React in my personal projects.</p>
         <div class="actions hero-actions">
           <a class="button button-primary" id="cv-link" href="output/pdf/EaintThwinKyaw_SoftwareEngineerCV.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg> View CV <svg class="icon icon-small" aria-hidden="true"><use href="#i-external"/></svg></a>
           <a class="text-link" href="#projects">Explore Projects <svg class="icon icon-small" aria-hidden="true"><use href="#i-down"/></svg></a>
+          <a class="text-link" href="#skills">Explore Skills <svg class="icon icon-small" aria-hidden="true"><use href="#i-down"/></svg></a>
         </div>
         <div class="hero-social">
           <a class="text-link" href="https://github.com/Kailli">GitHub <svg class="icon icon-small" aria-hidden="true"><use href="#i-external"/></svg></a>
@@ -146,12 +147,12 @@
             <div class="project-body">
               <p class="eyebrow">System Integration / HR Technology</p>
               <h3 id="biometric-title">HR Attendance &amp; Biometric Integration</h3>
-              <p>I connected biometric devices to Odoo so their logs could feed attendance and payroll.</p>
+              <p>I connected ZKT biometric devices to Odoo so their logs could feed attendance and payroll.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>PostgreSQL</li><li>Odoo</li><li>Device Integration</li></ul>
               <details class="case-study">
                 <summary aria-describedby="biometric-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
-                  <div><dt>How it works</dt><dd>The Python integration turns device logs into attendance records in PostgreSQL. Odoo HR and payroll use those records.</dd></div>
+                  <div><dt>How it works</dt><dd>A server-side Python scheduler fetches ZKT logs over SFTP every 3 seconds. The integration turns those logs into attendance records that Odoo HR and payroll can use.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -166,12 +167,13 @@
             <div class="project-body">
               <p class="eyebrow">Backend Engineering / APIs</p>
               <h3 id="api-title">Mobile Application &amp; REST API Integration</h3>
-              <p>I built the APIs employees use to check attendance, remaining work hours, and notifications on their phones.</p>
+              <p>I built APIs for a mobile HR app used by 8 companies, with around 100 users at one company.</p>
               <ul class="tags" aria-label="Technologies"><li>Python</li><li>REST APIs</li><li>JSON</li><li>PostgreSQL</li><li>Odoo</li></ul>
               <details class="case-study">
                 <summary aria-describedby="api-title"><span class="case-open">View Case Study</span><span class="case-close">Close Case Study</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></summary>
                 <dl class="case-facts">
-                  <div><dt>How it works</dt><dd>The mobile app and mini-app get HR data from Odoo through JSON endpoints. I supported both integrations and investigated timeouts in production.</dd></div>
+                  <div><dt>HR app</dt><dd>Employees can check attendance, remaining work hours, and notifications. The app supports one device per user and up to 3 backend accounts per company.</dd></div>
+                  <div><dt>Gold mini-app</dt><dd>I fixed an overwrite issue in the Gold mini-app API.</dd></div>
                 </dl>
                 <p class="confidential">Enterprise Project · Confidential</p>
               </details>
@@ -208,30 +210,42 @@
         </div>
         <div class="project-grid">
           <article class="project">
-            <a class="diagram-link" href="cloudSentinel-diagram.png" target="_blank" rel="noopener"><img src="cloudSentinel-diagram.png" alt="Open the CloudSentinel monitoring and incident response diagram" loading="lazy"></a>
+            <a class="diagram-link" href="images/projects/cloudsentinel-overview.svg" target="_blank" rel="noopener"><img src="images/projects/cloudsentinel-overview.svg" alt="Open the illustrative CloudSentinel dashboard preview" loading="lazy"></a>
             <div class="project-body">
               <h3>CloudSentinel</h3>
+              <p class="preview-note">Illustrative dashboard preview</p>
               <p>I built CloudSentinel to see when a service goes down and when it recovers. A React console shows incident history, and background jobs run HTTP checks and retry alerts.</p>
               <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>Celery</li><li>Redis</li></ul>
-              <a class="button button-outline" href="https://github.com/Kailli/cloudSentinel" target="_blank" rel="noopener">View GitHub Repository</a>
+              <div class="actions">
+                <a class="button button-outline" href="https://github.com/Kailli/cloudSentinel" target="_blank" rel="noopener">View GitHub Repository</a>
+                <a class="text-link" href="cloudSentinel-diagram.png" target="_blank" rel="noopener">Architecture diagram</a>
+              </div>
             </div>
           </article>
           <article class="project">
-            <a class="diagram-link" href="LedgerSync-diagram.png" target="_blank" rel="noopener"><img src="LedgerSync-diagram.png" alt="Open the LedgerSync reconciliation diagram" loading="lazy"></a>
+            <a class="diagram-link" href="images/projects/ledgersync-dashboard.svg" target="_blank" rel="noopener"><img src="images/projects/ledgersync-dashboard.svg" alt="Open the illustrative LedgerSync dashboard preview" loading="lazy"></a>
             <div class="project-body">
               <h3>LedgerSync</h3>
+              <p class="preview-note">Illustrative dashboard preview</p>
               <p>LedgerSync checks CSV and Excel bank statements before import. I built it to show why a match was suggested and record what a second reviewer decided.</p>
               <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>React</li><li>PostgreSQL</li><li>SQLAlchemy</li></ul>
-              <a class="button button-outline" href="https://github.com/Kailli/ledgersync" target="_blank" rel="noopener">View GitHub Repository</a>
+              <div class="actions">
+                <a class="button button-outline" href="https://github.com/Kailli/ledgersync" target="_blank" rel="noopener">View GitHub Repository</a>
+                <a class="text-link" href="LedgerSync-diagram.png" target="_blank" rel="noopener">Architecture diagram</a>
+              </div>
             </div>
           </article>
           <article class="project">
-            <a class="diagram-link" href="deliver-order-diagram.png" target="_blank" rel="noopener"><img src="deliver-order-diagram.png" alt="Open the Deliver Order Robot System prototype diagram" loading="lazy"></a>
+            <a class="diagram-link" href="images/projects/deliver-order-app.png" target="_blank" rel="noopener"><img src="images/projects/deliver-order-app.png" alt="Open a screenshot of the Deliver Order Robot System table selection screen" loading="lazy"></a>
             <div class="project-body">
               <h3>Deliver Order Robot System</h3>
+              <p class="preview-note">Expo prototype screenshot</p>
               <p>I built staff login, kitchen access by role, and a rules-based menu assistant. The Expo prototype lets guests browse the menu and fill a cart. Order submission and robot delivery are planned.</p>
               <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>PostgreSQL</li><li>Alembic</li><li>Expo</li></ul>
-              <a class="button button-outline" href="https://github.com/Kailli/deliver_order_robot_system" target="_blank" rel="noopener">View GitHub Repository</a>
+              <div class="actions">
+                <a class="button button-outline" href="https://github.com/Kailli/deliver_order_robot_system" target="_blank" rel="noopener">View GitHub Repository</a>
+                <a class="text-link" href="deliver-order-diagram.png" target="_blank" rel="noopener">Architecture diagram</a>
+              </div>
             </div>
           </article>
         </div>
@@ -262,7 +276,9 @@
             <p class="company">Myanmar Software Integrated Solutions (MSIS)</p>
             <ul>
               <li>Turn bank budget rules into Python workflows that check submissions and route approvals.</li>
-              <li>Build mobile HR APIs and connect biometric devices to Odoo for attendance tracking.</li>
+              <li>Build REST APIs for a mobile HR app used by 8 companies, with around 100 users at one company.</li>
+              <li>Fetch ZKT attendance logs over SFTP every 3 seconds with a server-side Python scheduler and sync them to Odoo.</li>
+              <li>Fixed an overwrite issue in the Gold mini-app API.</li>
               <li>Deploy to AWS EC2 and on-premises Linux servers. Investigate API timeouts and fix Docker or Nginx configuration issues.</li>
               <li>Review code and mentor junior developers.</li>
             </ul>

@@ -4,7 +4,7 @@ A static portfolio highlighting software engineering experience in Python backen
 
 ## Personal engineering demos
 
-The portfolio presents each demo with its flow diagram and source repository:
+The portfolio presents each demo with an app screenshot or dashboard illustration, a flow diagram, and a source repository:
 
 - **CloudSentinel** uses scheduled health checks, incident tracking, and alert retries. [GitHub](https://github.com/Kailli/cloudSentinel)
 - **LedgerSync** validates statement imports and records reviewed reconciliation decisions. [GitHub](https://github.com/Kailli/ledgersync)
@@ -18,7 +18,7 @@ These are independent demos, separate from the professional enterprise case stud
 python3 -m http.server 8097 --bind 127.0.0.1
 ```
 
-Open [http://localhost:8097/](http://localhost:8097/). This static site has no build step and is configured for GitHub Pages at `/se_portfilo/`.
+Open [http://localhost:8097/](http://localhost:8097/). This static site has no build step and is configured for GitHub Pages at `/se_portfolio/`.
 
 ## Files
 

@@ -240,7 +240,7 @@ h3 {
   letter-spacing: -.052em;
 }
 
-.hero-specialties {
+.hero-availability {
   margin-top: 13px;
   color: var(--caramel);
   font-size: clamp(.79rem, 1.3vw, .98rem);
@@ -389,6 +389,7 @@ h3 {
 #personal-projects .project-body h3, #personal-projects .project-body p { margin: 0; }
 #personal-projects .project-body h3 { line-height: 1.15; }
 #personal-projects .project-body p { line-height: 1.55; }
+#personal-projects .preview-note { color: var(--muted); font-size: .82rem; }
 #personal-projects .project-body .button { align-self: flex-start; margin-top: 4px; }
 
 .project {
